@@ -1,5 +1,5 @@
 # Tarkvara arendamine linnafooride juhtimiseks
-* ## [Ideas]()
+* ## [Ideas](https://github.com/Nkk15-21/Traffic-Light-Management/wiki/Ideas)
 > 1. Using machine learning to predict traffic congestion
 > 2. Automatic adaptation of signals based on data
 > 3. Integration with navigation services (Google Maps API, Waze)
@@ -8,7 +8,7 @@
 
 ***
 
-* ## [To Do]()
+* ## [To Do](https://github.com/Nkk15-21/Traffic-Light-Management/wiki/To-Do)
 > 1. Define system architecture
 > 2. Design UI mockup for the user interface
 > 3. Set up server infrastructure (Backend, API)
@@ -18,21 +18,21 @@
 
 ***
 
-* ## [In Progress]()
+* ## [In Progress](https://github.com/Nkk15-21/Traffic-Light-Management/wiki/In-Progress)
 >1. Implementing the signal optimization algorithm (Python, TensorFlow)
 >2. Developing the frontend interface (React.js)
 >3. Developing API for data exchange (Flask, FastAPI)
 
 ***
 
-* ## [Testing/Review]()
+* ## [Testing/Review](https://github.com/Nkk15-21/Traffic-Light-Management/wiki/Testing-Review)
 > 1. Unit tests for API (PyTest, Postman)
 > 2. UI cross-browser compatibility testing
 > 3. Latency check in sensor data processing
 
 ***
 
-* ## [Done]()
+* ## [Done](https://github.com/Nkk15-21/Traffic-Light-Management/wiki/Done)
 > 1. API documentation written
 > 2. CI/CD setup for automatic deployment
 > 3. Database successfully tested
